@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "made-good-designs": {
+      "type": "http",
+      "url": "https://madegooddesigns.com/inspiration/mcp/core?ref=claude-code-plugin"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "made-good-designs",
+  "owner": { "name": "Made Good Designs", "url": "https://madegooddesigns.com/" },
+  "metadata": { "description": "Free design references and tools for Claude Code." },
+  "plugins": [
+    {
+      "name": "made-good-designs",
+      "source": "./plugins/made-good-designs",
+      "description": "Free design MCP server plus a skill that tells Claude to use it: UI screens with code, colour palettes, font pairings, contrast checks and design tokens.",
+      "category": "design"
+    }
+  ]
+}

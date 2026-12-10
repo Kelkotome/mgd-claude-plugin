@@ -1,0 +1,24 @@
+{
+  "name": "made-good-designs",
+  "version": "1.0.0",
+  "description": "Free design MCP server for Claude Code, plus a skill that tells Claude to use it before building UI: UI screen references with code, colour palettes, font pairings, contrast checks, type scales and design tokens.",
+  "author": {
+    "name": "Made Good Designs",
+    "url": "https://madegooddesigns.com/"
+  },
+  "homepage": "https://madegooddesigns.com/design-mcp-server/",
+  "repository": "https://github.com/Kelkotome/mgd-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "ui",
+    "mcp",
+    "color-palette",
+    "typography",
+    "fonts",
+    "design-tokens",
+    "shadcn",
+    "inspiration"
+  ],
+  "privacyPolicyUrl": "https://madegooddesigns.com/design-mcp-server/privacy/"
+}
