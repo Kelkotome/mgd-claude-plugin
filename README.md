@@ -4,12 +4,7 @@ Adds the free [Made Good Designs](https://madegooddesigns.com/design-mcp-server/
 
 Claude Code keeps MCP tools out of view until it decides to look for them, so on its own it rarely reaches for a design server. The skill fixes that: when a task involves UI, colour or type, Claude loads the design tools and works from real references.
 
-## Install
-
-```
-/plugin marketplace add Kelkotome/mgd-claude-plugin
-/plugin install made-good-designs@made-good-designs
-```
+Setup guide: https://madegooddesigns.com/design-mcp-server/
 
 ## What you get
 
@@ -17,22 +12,21 @@ Claude Code keeps MCP tools out of view until it decides to look for them, so on
 - **Colour:** website palettes with roles, colour combinations and WCAG contrast checks.
 - **Type:** font pairings, type scales and the typefaces brands use.
 - **Themes and specs:** shadcn/ui themes and DESIGN.md files.
-- **More design tools:** icons, colour scales, design tokens, converters and print sizes through `browse_design_tools` / `run_design_tool`.
+- **More design tools:** icons, colour scales, design tokens and print sizes through `browse_design_tools` and `run_design_tool`.
 
-No account, no API key. The server is public and read-only.
+No account and no API key. The server is public and its tools are read-only.
 
-## What's in this plugin
+## What's in the plugin
 
-| File | Purpose |
-|---|---|
-| `plugins/made-good-designs/.mcp.json` | Connects Claude Code to `https://madegooddesigns.com/inspiration/mcp/core` (24 core tools; the rest are reachable through `browse_design_tools`). |
-| `plugins/made-good-designs/skills/design-references/SKILL.md` | Tells Claude when and how to use the design tools. |
+- **One remote MCP server:** the lean Made Good Designs endpoint, https://madegooddesigns.com/inspiration/mcp/core (24 core tools; the rest are reachable through `browse_design_tools`).
+- **One skill, design-references:** tells Claude when and how to use the design tools.
 
 Already added Made Good Designs from Claude's connector directory? The skill works with that connection too; you can keep either.
 
-## Privacy
+## Privacy and support
 
-See https://madegooddesigns.com/design-mcp-server/privacy/
+- Privacy policy: https://madegooddesigns.com/design-mcp-server/privacy/
+- Support: hello@madegooddesigns.com
 
 ## License
 

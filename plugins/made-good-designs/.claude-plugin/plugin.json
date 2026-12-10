@@ -1,6 +1,6 @@
 {
   "name": "made-good-designs",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Free design MCP server for Claude Code, plus a skill that tells Claude to use it before building UI: UI screen references with code, colour palettes, font pairings, contrast checks, type scales and design tokens.",
   "author": {
     "name": "Made Good Designs",
