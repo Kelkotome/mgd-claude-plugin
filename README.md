@@ -4,6 +4,8 @@ Adds the free [Made Good Designs](https://madegooddesigns.com/design-mcp-server/
 
 Claude Code keeps MCP tools out of view until it decides to look for them, so on its own it rarely reaches for a design server. The skill fixes that: when a task involves UI, colour or type, Claude loads the design tools and works from real references.
 
+**Install:** [get it from the Claude plugin directory](https://claude.ai/customize/plugins/id/6e0e7605-7335-48c0-adf9-f6ad2ca103d6%40anthropic-plugin-directory?via=directory). It works in Claude Code, Cowork and the Claude apps.
+
 Setup guide: https://madegooddesigns.com/design-mcp-server/
 
 ## What you get
